@@ -12,5 +12,5 @@ spec:
   template:
     spec:
       containers:
-        - image: quay.io/rhads-rishabh/public:20818767ba0fd7fb3b78e3c5780f0487555b3864
+        - image: quay.io/rhads-rishabh/public:fe222afb31838a08a814edc79c2a25029ddea571
           name: container-image
